@@ -19,7 +19,7 @@
                 <li><a href="#experience">Work Experience</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
-            <button class="btn">Resume</button>
+            <a href="assets/OmNath_CV.pdf" download class="btn">Resume</a>
         </div>
     </nav>
 
@@ -32,12 +32,33 @@
             </p>
 
             <div class="hero_btns">
-                <button class="btn">Download Resume</button>
-                <button class="btn">View Projects</button>
+                <a href="assets/OmNath_CV.pdf" download class="btn">Download Resume</a>
+                <a href="#projects" class="btn">View Projects</a>
+                <a href="#contact" class="btn btn-alt">Let's Chat</a>
             </div>
         </div>
         <div class="hero_right">
-            <img src="profile.png" class="hero-img" alt="Profile Picture">
+            <img src="assets/profile.png" class="hero-img" alt="Profile Picture">
+        </div>
+    </section>
+
+    <section class="home_actions">
+        <div class="home_actions_inner">
+            <div class="action_card">
+                <h3>Build modern experiences</h3>
+                <p>I create responsive websites and web applications that look sharp and perform smoothly on every device.</p>
+                <a href="#projects" class="btn btn-alt">See Projects</a>
+            </div>
+            <div class="action_card">
+                <h3>Capture your story</h3>
+                <p>Photography and content creation that helps brands connect with their audience through strong visuals.</p>
+                <a href="#contact" class="btn btn-alt">Book a chat</a>
+            </div>
+            <div class="action_card">
+                <h3>Grow your presence</h3>
+                <p>I support social media, digital campaigns, and live production to help you reach people more effectively.</p>
+                <a href="#contact" class="btn btn-alt">Work together</a>
+            </div>
         </div>
     </section>
 
@@ -82,6 +103,22 @@
                     <h3><span style="color: #2480e2;">3 Completed</span></h3>
                 </div>
             </div>
+        </div>
+    </section>
+
+    <section id="skills" class="skills">
+        <p class="exp-tag">Core abilities</p>
+        <h2 class="exp_title">My <span style="color: #2480e2;">Skills</span></h2>
+        <p class="skills_intro">I combine programming, design, and communication skills to build websites, manage content, and deliver digital experiences.</p>
+        <div class="skill_tags">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>PHP</span>
+            <span>MySQL</span>
+            <span>React</span>
+            <span>Photography</span>
+            <span>Social Media</span>
         </div>
     </section>
 
@@ -144,7 +181,7 @@
     </section>
 
     <!-- experience section goes here -->
-    <section>
+    <section id="experience">
         <div class="exp">
             <p class="exp-tag">Career path</p>
             <h2 class="exp_title">mY <span style="color: #2480e2;">Experience</span></h2>
@@ -208,7 +245,7 @@
 
 
     <!-- Project Section goes here -->
-    <section>
+    <section id="projects">
         <div class="proj">
             <div class="proj_hd">
                 <h2 class="proj_title">mY <span style="color: #2480e2;"> Projects</span></h2>
@@ -220,16 +257,15 @@
             <div class="my_proj">
                 <div class="proj_card">
                     <div class="proj_img">
-                        <img src="proj_1.png" alt="Doctor Appointment System">
+                        <img src="assets/proj_1.png" alt="Doctor Appointment System">
                     </div>
                     <h3>Doctor Appointment System</h3>
                     <div class="proj_li">
                         <ul>
-                            <li class="li"></li>
-                            <li class="li">CSS</li>
-                            <li class="li">JS</li>
-                            <li class="li">PHP</li>
-                            <li class="li">MySQL</li>
+                            <li class="li">React</li>
+                            <li class="li">Node Js</li>
+                            <li class="li">Express</li>
+                            <li class="li">Mongo DB</li>
                         </ul>
                     </div>
                     <p>Built a simple booking interface for patients to schedule appointments and manage records.</p>
@@ -237,7 +273,7 @@
 
                 <div class="proj_card">
                     <div class="proj_img">
-                        <img src="proj_2.png" alt="Travel Booking System">
+                        <img src="assets/proj_2.png" alt="Travel Booking System">
                     </div>
                     <h3>Travel Booking System</h3>
                     <div class="proj_li">
@@ -275,6 +311,25 @@
         </div>
     </section>
 
+    <section class="testimonial_section">
+        <p class="exp-tag">Praise</p>
+        <h2>Client <span style="color: #2480e2;">Testimonials</span></h2>
+        <div class="testimonial_cards">
+            <div class="testimonial_card">
+                <p>"Om delivered our website quickly and kept the design clean and easy to use. Communication was smooth and the result looks great."</p>
+                <span>— Priya, Startup Founder</span>
+            </div>
+            <div class="testimonial_card">
+                <p>"I appreciated the energy and creativity in the project. Om went beyond expectations to support our social campaign."</p>
+                <span>— Raj, Media Coordinator</span>
+            </div>
+            <div class="testimonial_card">
+                <p>"A strong blend of technical skill and visual sense. The final site was fast, polished, and exactly what we needed."</p>
+                <span>— Aditi, Event Producer</span>
+            </div>
+        </div>
+    </section>
+
     <!-- certificates section goes here -->
     <section class="cert_section">
         <div class="cert_header">
@@ -285,23 +340,23 @@
             <button id="certNext" class="cert_control cert_next" aria-label="Next certificate">&#8250;</button>
             <div class="cert_track_inner" id="certTrackInner">
                 <div class="cert_card">
-                    <img src="cert_1.jpeg" alt="Certificate 1">
+                    <img src="assets/cert_1.jpeg" alt="Certificate 1">
                     <p>Certified Web Development using MERN stack course with hands-on project work.</p>
                 </div>
                 <div class="cert_card">
-                    <img src="cert_2.jpeg" alt="Certificate 2">
+                    <img src="assets/cert_2.jpeg" alt="Certificate 2">
                     <p>Completed advanced front-end training for HTML, CSS, and JavaScript and PHP.</p>
                 </div>
                 <div class="cert_card">
-                    <img src="cert_3.jpeg" alt="Certificate 3">
+                    <img src="assets/cert_3.jpeg" alt="Certificate 3">
                     <p>Earned certification with Python Programming .</p>
                 </div>
                 <div class="cert_card">
-                    <img src="cert_4.jpeg" alt="Certificate 4">
+                    <img src="assets/cert_4.jpeg" alt="Certificate 4">
                     <p>Secured a professional certificate of Diploma in Computer Science and Technology.</p>
                 </div>
                 <div class="cert_card">
-                    <img src="cert_5.jpeg" alt="Certificate 5">
+                    <img src="assets/cert_5.jpeg" alt="Certificate 5">
                     <p>Achieved certification in Youth Parliament.</p>
                 </div>
                 <div class="cert_card">
